@@ -6,14 +6,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "bajar-dor", title: "BajarDor", eyebrow: "Marketplace pricing app", category: "Frontend",
-    description: "A polished product discovery interface for comparing prices, exploring categories, and browsing everyday essentials.",
-    longDescription: "BajarDor is a marketplace-inspired product discovery app built to make price comparison and browsing more accessible. The interface focuses on clear product cards, easy navigation, and a clean shopping experience that works well across devices.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "MongoDB"], gradient: "mint", symbol: "↗",
-    image: "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1200&q=80",
-    liveUrl: "https://bajar-dor-26-59rx.vercel.app", repoUrl: "https://github.com/NayeemurRahman0017/bajar-dor.git",
-    challenge: "One of the main challenges was presenting a large amount of product and pricing information in a way that stayed clean, understandable, and mobile-friendly. I needed to balance useful details like price comparisons, categories, and browsing flow without making the interface look crowded or confusing. This required careful layout planning, clear hierarchy, and a focus on creating a smooth shopping experience for users on different screen sizes.",
-    improvements: ["Add real-time price tracking", "Improve product search and filters", "Add user accounts and wishlist features"]
+    slug: "prep-pilot", title: "PrepPilot", eyebrow: "AI resume & interview prep", category: "Full-stack",
+    description: "An AI-powered platform for polishing resumes and rehearsing interviews with tailored, actionable feedback.",
+    longDescription: "PrepPilot is an AI-powered career preparation platform built to help job seekers strengthen their resumes and get interview-ready. A resume can be uploaded as a PDF or Word document, parsed, and scored against the target role with specific suggestions on what to fix. A guided interview practice flow generates role-tailored questions, evaluates each answer, and stores results so progress is easy to review over time. Authentication, secure file uploads, payment handling, and a responsive layout keep the experience smooth from phone to desktop.",
+    stack: ["React", "Vite", "Tailwind CSS", "Express", "MongoDB"], gradient: "mint", symbol: "✦",
+    image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=1200&q=80",
+    liveUrl: "https://preppilot-frontend-two.vercel.app", repoUrl: "https://github.com/NayeemurRahman0017/PrepPilot.git",
+    challenge: "The main challenge was turning a raw resume document into feedback that felt specific and useful rather than generic. Parsing PDF and Word files reliably, sending them to the AI service, and returning structured suggestions without leaving the user staring at a loading screen took careful API design and error handling. On top of that, the interview flow, authentication, file uploads, and payment steps all had to coexist in one interface, so organizing them into a clear, low-friction journey across screen sizes was the real design problem.",
+    improvements: ["Add role-specific question banks with spaced repetition", "Add timed mock interviews with voice answers", "Add shareable progress reports and recruiter-ready summaries"]
   },
   {
     slug: "pizza-hub", title: "PizzaHub", eyebrow: "Pizza ordering platform", category: "Full-stack",
